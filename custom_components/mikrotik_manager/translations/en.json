@@ -66,10 +66,6 @@
       "title": "RouterOS update available for {name}",
       "description": "{name} runs {installed}; {latest} is available. Update it in MikroTik Manager so backups and Change Guard apply."
     },
-    "fleet_errors": {
-      "title": "Errors in the last 24 hours",
-      "description": "MikroTik Manager reports {count} critical alert(s) in the last 24 hours."
-    },
     "config_health_finding": {
       "title": "{name}: {title}",
       "description": "MikroTik Manager's config health audit found a critical issue on {name}: {detail} Review and fix it in the manager's Config health tab; this clears itself once the finding is resolved."

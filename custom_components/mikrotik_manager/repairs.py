@@ -36,12 +36,6 @@ def _wanted(entry_id: str, data: dict) -> dict[str, tuple[str, ir.IssueSeverity,
                  "title": f.get("title") or f["rule"],
                  "detail": f.get("detail") or "See the device's Config health in MikroTik Manager."},
             )
-    alerts = (data.get("summary") or {}).get("alerts") or {}
-    errors = alerts.get("critical") or 0
-    if isinstance(errors, (int, float)) and errors > 0:
-        out[f"{entry_id}_fleet_errors"] = (
-            "fleet_errors", ir.IssueSeverity.ERROR, {"count": str(int(errors))}
-        )
     return out
 
 
