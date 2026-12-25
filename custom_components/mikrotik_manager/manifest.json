@@ -1,7 +1,7 @@
 {
   "domain": "mikrotik_manager",
   "name": "MikroTik Manager",
-  "version": "2026.12.24.2",
+  "version": "2026.12.24.3",
   "documentation": "https://github.com/davidcoulson/homeassistant-mikrotik_manager",
   "issue_tracker": "https://github.com/davidcoulson/homeassistant-mikrotik_manager/issues",
   "codeowners": ["@davidcoulson"],
